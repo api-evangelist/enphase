@@ -132,7 +132,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Enphase Agentic Access](https://apis.io/agentic-access/enphase/enphase-agentic-access/)
+- [Enphase Energy Agentic Access](https://apis.io/agentic-access/enphase/enphase-agentic-access/)
+
+#### JSON Schema (44)
+
+The data models the API reads and writes.
+
+- [AccessTokenResponse](https://apis.io/schemas/enphase/enphase-access-token-response/)
+- [ChargeSessionDetailsResponse](https://apis.io/schemas/enphase/enphase-charge-session-details-response/)
+- [ChargerSummaryResponse](https://apis.io/schemas/enphase/enphase-charger-summary-response/)
+- [DefaultCommandResponse](https://apis.io/schemas/enphase/enphase-default-command-response/)
+- [DeviceLevelEnchargeTelemetryResponse](https://apis.io/schemas/enphase/enphase-device-level-encharge-telemetry-response/)
+- [DeviceLevelPVProductionResponse](https://apis.io/schemas/enphase/enphase-device-level-pvproduction-response/)
+- [EnvoysResponse](https://apis.io/schemas/enphase/enphase-envoys-response/)
+- [EVEnergyResponse](https://apis.io/schemas/enphase/enphase-evenergy-response/)
+- [EventCreateRequest](https://apis.io/schemas/enphase/enphase-event-create-request/)
+- [EventCreateRequestV2](https://apis.io/schemas/enphase/enphase-event-create-request-v2/)
+- [EventOptoutOptinRequest](https://apis.io/schemas/enphase/enphase-event-optout-optin-request/)
+- [EventResponse](https://apis.io/schemas/enphase/enphase-event-response/)
+- [EventUpdateRequest](https://apis.io/schemas/enphase/enphase-event-update-request/)
+- [EVEventsResponse](https://apis.io/schemas/enphase/enphase-evevents-response/)
+- [EVIntervalEnergyResponse](https://apis.io/schemas/enphase/enphase-evinterval-energy-response/)
+- [ForecastRequest](https://apis.io/schemas/enphase/enphase-forecast-request/)
+- [ForecastResponse](https://apis.io/schemas/enphase/enphase-forecast-response/)
+- [GsApiApplication](https://apis.io/schemas/enphase/enphase-gs-api-application/)
+- [GsApiListApplicationResponse](https://apis.io/schemas/enphase/enphase-gs-api-list-application-response/)
+- [GsApiProgram](https://apis.io/schemas/enphase/enphase-gs-api-program/)
+- [GsApiVPP](https://apis.io/schemas/enphase/enphase-gs-api-vpp/)
+- [GsApiVppEventResponse](https://apis.io/schemas/enphase/enphase-gs-api-vpp-event-response/)
+- [InvertersSummaryByEnvoyOrSiteResponse](https://apis.io/schemas/enphase/enphase-inverters-summary-by-envoy-or-site-response/)
+- [OCPPConfigurationRequest](https://apis.io/schemas/enphase/enphase-ocppconfiguration-request/)
+- [OCPPConfigurationStatusResponse](https://apis.io/schemas/enphase/enphase-ocppconfiguration-status-response/)
+- …and 19 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Enphase Context](https://apis.io/jsonld/enphase/enphase-context/)
 
 #### Collections (3)
 
@@ -142,39 +179,76 @@ Postman and Open Collection request collections.
 - [Monitoring API](https://apis.io/collections/enphase/open-enphase-monitoring-api/)
 - [API Reference](https://apis.io/collections/enphase/open-enphase-vpp-api/)
 
-#### Overlays (3)
+#### Overlays (40)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Enphase Commissioning Overlay](https://apis.io/overlays/enphase/enphase-commissioning-overlay/)
-- [Enphase Monitoring Overlay](https://apis.io/overlays/enphase/enphase-monitoring-overlay/)
-- [Enphase Vpp Overlay](https://apis.io/overlays/enphase/enphase-vpp-overlay/)
+- [Enphase Energy Activations Api Certification Overlay](https://apis.io/overlays/enphase/enphase-activations-api-certification-overlay/)
+- [Enphase Energy Activations Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-activations-api-phrasing-overlay/)
+- [Enphase Energy Applications Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-applications-api-phrasing-overlay/)
+- [Enphase Energy Arrays Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-arrays-api-phrasing-overlay/)
+- [Enphase Energy Auth Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-auth-api-phrasing-overlay/)
+- [Enphase Energy Commissioning Overlay](https://apis.io/overlays/enphase/enphase-commissioning-overlay/)
+- [Enphase Energy Companies Api Certification Overlay](https://apis.io/overlays/enphase/enphase-companies-api-certification-overlay/)
+- [Enphase Energy Companies Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-companies-api-phrasing-overlay/)
+- [Enphase Energy Device Level Monitoring Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-device-level-monitoring-api-phrasing-overlay/)
+- [Enphase Energy Device Level Production Monitoring Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-device-level-production-monitoring-api-phrasing-overlay/)
+- [Enphase Energy Estimate Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-estimate-api-phrasing-overlay/)
+- [Enphase Energy Ev Charger Control Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-ev-charger-control-api-phrasing-overlay/)
+- [Enphase Energy Ev Charger Monitoring Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-ev-charger-monitoring-api-phrasing-overlay/)
+- [Enphase Energy Events Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-events-api-phrasing-overlay/)
+- [Enphase Energy Forecast Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-forecast-api-phrasing-overlay/)
+- [Enphase Energy Grid Profiles Api Certification Overlay](https://apis.io/overlays/enphase/enphase-grid-profiles-api-certification-overlay/)
+- [Enphase Energy Grid Profiles Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-grid-profiles-api-phrasing-overlay/)
+- [Enphase Energy Home Owner Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-home-owner-api-phrasing-overlay/)
+- [Enphase Energy Manage Vpps Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-manage-vpps-api-phrasing-overlay/)
+- [Enphase Energy Meters Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-meters-api-phrasing-overlay/)
+- [Enphase Energy Monitoring Overlay](https://apis.io/overlays/enphase/enphase-monitoring-overlay/)
+- [Enphase Energy Programs Api Certification Overlay](https://apis.io/overlays/enphase/enphase-programs-api-certification-overlay/)
+- [Enphase Energy Programs Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-programs-api-phrasing-overlay/)
+- [Enphase Energy Pvmanufacturers Api Certification Overlay](https://apis.io/overlays/enphase/enphase-pvmanufacturers-api-certification-overlay/)
+- [Enphase Energy Pvmanufacturers Api Phrasing Overlay](https://apis.io/overlays/enphase/enphase-pvmanufacturers-api-phrasing-overlay/)
+- …and 15 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Enphase Energy API Rules](https://apis.io/rules/enphase/enphase-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Enphase Authentication](https://apis.io/security/enphase/enphase-authentication/)
-- [Enphase Domain Security](https://apis.io/security/enphase/enphase-domain-security/)
-- [Enphase Vulnerability Disclosure](https://apis.io/security/enphase/enphase-vulnerability-disclosure/)
+- [Enphase Energy Authentication](https://apis.io/security/enphase/enphase-authentication/)
+- [Enphase Energy Domain Security](https://apis.io/security/enphase/enphase-domain-security/)
+- [Enphase Energy Vulnerability Disclosure](https://apis.io/security/enphase/enphase-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Enphase Scopes](https://apis.io/scopes/enphase/enphase-scopes/)
+- [Enphase Energy Scopes](https://apis.io/scopes/enphase/enphase-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (3)
 
 Published plans, tiers and prices.
 
-- [Enphase Plans](https://apis.io/plans/enphase/enphase-plans/)
+- [Enphase Energy Plans](https://apis.io/plans/enphase/enphase-plans/)
+- [Enphase Energy Plans Pricing](https://apis.io/plans/enphase/enphase-plans-pricing/)
+- [Enphase Energy Price Estimates](https://apis.io/plans/enphase/enphase-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Enphase Rate Limits](https://apis.io/rate-limits/enphase/enphase-rate-limits/)
+- [Enphase Energy Rate Limits](https://apis.io/rate-limits/enphase/enphase-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Enphase Energy Finops](https://apis.io/finops/enphase/enphase-finops/)
 
 ## Where to find this API
 
@@ -196,18 +270,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 65.2** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 68.6** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 56.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 68.4 |
+| Contract quality | 58.2 |
+| Contract governance | 31.8 |
+| Operational transparency | 69.0 |
 | Developer ergonomics | 63.2 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 35.9** — agent-ready
+**Agent readiness 35.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -220,7 +294,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -232,6 +306,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.9** — Energy & Utilities
 
